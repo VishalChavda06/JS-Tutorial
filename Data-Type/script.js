@@ -103,5 +103,51 @@ sayHello(); // call the function
 // Output is - Hello , welcome our Tutorial 😊
 
 
- 
+/*
+  Dynamic typing :-
+   - MotherTongue mean is - Js mein static typeing nahi hai , and yaha par hai dynamic typing. Jiska matlab hai ki aap data ko change ke skte ho kyuki yaha par dynamic typeing hai.
 
+    Example :- 
+    let a = 10
+    a = "Vishal Chavda"
+    a = true
+    a = null
+    console.log(a) //Vishal Chavda
+
+  - Type of quirks (example :- typeof null = obeject)
+    -below the example you can see the type of the data type.
+*/
+
+// Type of quirks Examples :-
+
+let a = 12
+console.log(typeof a) // Number
+
+let b = "Vishal Chavda"
+console.log(typeof b) // String
+
+let c = true
+console.log(typeof c) // Boolean
+
+let d = null
+console.log(typeof d) // Object
+
+let e = undefined
+console.log(typeof e) // undefined
+
+let f = Symbol("123")
+console.log(typeof f) // Symbol
+
+let g = 123456789012345678901234567890n
+console.log(typeof g) // BigInt
+
+/* 
+  
+  Type coercion :- (== vs ===)
+
+   MotherTonuge mean is -  conpect jsimein aapka ek data type automatically convert kar deta hai.
+
+   example :- 
+    - "5" + 1  ("5" is string and 1 is number) they can't accpet. But the answer is 51.
+    
+*/
